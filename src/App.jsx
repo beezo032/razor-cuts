@@ -347,7 +347,7 @@ function App() {
         <div className="container hero-wrapper">
           <div className="hero-content">
             <div className="hero-badge">
-              <Sparkles size={14} className="gold-text" />
+              <Sparkles size={14} className="red-text" />
               <span>Sleek Fades & Classic Straight Razor Shaves</span>
             </div>
             <h1 className="hero-title">
@@ -360,7 +360,7 @@ function App() {
             
             <div className="hero-stats">
               <div className="stat-item">
-                <div className="stat-number">4.5<Star fill="var(--color-accent-gold)" color="var(--color-accent-gold)" size={16} className="inline-star" /></div>
+                <div className="stat-number">4.5<Star fill="var(--color-accent-red)" color="var(--color-accent-red)" size={16} className="inline-star" /></div>
                 <div className="stat-label">Google Rating</div>
               </div>
               <div className="stat-border"></div>
@@ -489,7 +489,7 @@ function App() {
 
           <div className="text-center menu-cta-box">
             <p>Not sure what to choose? We recommend <strong>The Royal Treatment</strong> for the ultimate reboot.</p>
-            <a href="#book" className="btn btn-gold">Request Custom Time Slot</a>
+            <a href="#book" className="btn btn-red">Request Custom Time Slot</a>
           </div>
         </div>
       </section>
@@ -506,15 +506,15 @@ function App() {
               </p>
               <div className="transform-points">
                 <div className="point-item">
-                  <Check size={16} className="gold-text" />
+                  <Check size={16} className="red-text" />
                   <span>Surgically sharp razor lineups</span>
                 </div>
                 <div className="point-item">
-                  <Check size={16} className="gold-text" />
+                  <Check size={16} className="red-text" />
                   <span>Consistent skin fading without harsh lines</span>
                 </div>
                 <div className="point-item">
-                  <Check size={16} className="gold-text" />
+                  <Check size={16} className="red-text" />
                   <span>Bespoke beard trimming and sculpting</span>
                 </div>
               </div>
@@ -601,7 +601,7 @@ function App() {
             <div className="crew-card join-crew-card">
               <div className="join-crew-content">
                 <div className="join-icon-box">
-                  <Scissors size={40} className="gold-text" />
+                  <Scissors size={40} className="red-text" />
                 </div>
                 <h3>Join The Crew</h3>
                 <p>We are always on the lookout for talented, licensed barbers who live and breathe grooming excellence. We offer competitive commissions, a premium atmosphere, and a massive loyal clientele.</p>
@@ -610,7 +610,7 @@ function App() {
                   <span>✓ Walk-ins Provided Daily</span>
                   <span>✓ Modern Upscale Facility</span>
                 </div>
-                <a href="tel:+18436288468" className="btn btn-gold">Apply Today</a>
+                <a href="tel:+18436288468" className="btn btn-red">Apply Today</a>
               </div>
             </div>
           </div>
@@ -690,7 +690,7 @@ function App() {
                   ))}
                 </ul>
 
-                <a href="#book" className={`btn ${membership.popular ? 'btn-gold' : 'btn-secondary'} membership-btn`}>
+                <a href="#book" className={`btn ${membership.popular ? 'btn-red' : 'btn-secondary'} membership-btn`}>
                   Subscribe Now
                 </a>
               </div>
@@ -750,7 +750,7 @@ function App() {
                 </div>
                 <div className="testimonial-rating">
                   {[...Array(reviews[currentReview].stars)].map((_, i) => (
-                    <Star key={i} fill="var(--color-accent-gold)" color="var(--color-accent-gold)" size={18} />
+                    <Star key={i} fill="var(--color-accent-red)" color="var(--color-accent-red)" size={18} />
                   ))}
                 </div>
                 <p className="testimonial-quote">"{reviews[currentReview].text}"</p>
@@ -819,14 +819,14 @@ function App() {
               
               <div className="booking-quick-contacts">
                 <div className="quick-contact-item">
-                  <Phone size={18} className="gold-text" />
+                  <Phone size={18} className="red-text" />
                   <div>
                     <span>Call Shop Direct</span>
                     <strong><a href="tel:+18436288468">(843) 628-8468</a></strong>
                   </div>
                 </div>
                 <div className="quick-contact-item">
-                  <MapPin size={18} className="gold-text" />
+                  <MapPin size={18} className="red-text" />
                   <div>
                     <span>Visit Us</span>
                     <strong>5 S Alliance Dr # B, Goose Creek</strong>
@@ -903,7 +903,7 @@ function App() {
                 <textarea id="message" name="message" value={formData.message} onChange={handleChange} rows="3" placeholder="Let us know if you want a particular fade level or shave preferences..."></textarea>
               </div>
 
-              <button type="submit" className="btn btn-gold submit-btn" style={{ width: '100%' }}>Submit Appointment Request</button>
+              <button type="submit" className="btn btn-red submit-btn" style={{ width: '100%' }}>Submit Appointment Request</button>
             </form>
           </div>
         </div>
@@ -919,7 +919,7 @@ function App() {
               
               <div className="location-details-list">
                 <div className="location-detail-card-item">
-                  <MapPin className="gold-text" size={24} />
+                  <MapPin className="red-text" size={24} />
                   <div>
                     <h4>Find Us At</h4>
                     <p>5 S Alliance Dr # B<br/>Goose Creek, SC 29445</p>
@@ -927,7 +927,7 @@ function App() {
                 </div>
 
                 <div className="location-detail-card-item">
-                  <Phone className="gold-text" size={24} />
+                  <Phone className="red-text" size={24} />
                   <div>
                     <h4>Speak with Us</h4>
                     <p><a href="tel:+18436288468" className="hover-underline">(843) 628-8468</a></p>
@@ -935,7 +935,7 @@ function App() {
                 </div>
 
                 <div className="location-detail-card-item">
-                  <Clock className="gold-text" size={24} />
+                  <Clock className="red-text" size={24} />
                   <div>
                     <h4>Open Hours</h4>
                     <div className="hours-grid-display">

@@ -1,17 +1,15 @@
 :root {
-  --color-bg-primary: #0a0a0a;
-  --color-bg-secondary: #121212;
-  --color-bg-tertiary: #1a1a1a;
-  --color-bg-card: #161616;
+  --color-bg-primary: #070707;
+  --color-bg-secondary: #0f0f0f;
+  --color-bg-tertiary: #151515;
+  --color-bg-card: #121212;
   
   --color-text-primary: #ffffff;
-  --color-text-secondary: #c5c5c5;
-  --color-text-muted: #888888;
+  --color-text-secondary: #cccccc;
+  --color-text-muted: #777777;
 
-  --color-accent-red: #9e1b1b;
-  --color-accent-red-hover: #7d1414;
-  --color-accent-gold: #c5a880;
-  --color-accent-gold-hover: #b3946d;
+  --color-accent-red: #cc0000;
+  --color-accent-red-hover: #990000;
   
   --font-heading: 'Oswald', sans-serif;
   --font-body: 'Inter', sans-serif;
@@ -20,13 +18,13 @@
   --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
   
-  --shadow-premium: 0 10px 30px rgba(0, 0, 0, 0.5);
-  --shadow-glow: 0 0 20px rgba(197, 168, 128, 0.15);
+  --shadow-premium: 0 10px 30px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 20px rgba(204, 0, 0, 0.25);
 }
 
 ::selection {
-  background-color: var(--color-accent-gold);
-  color: var(--color-bg-primary);
+  background-color: var(--color-accent-red);
+  color: var(--color-text-primary);
 }
 
 ::-webkit-scrollbar {
@@ -43,7 +41,7 @@
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-accent-gold);
+  background: var(--color-accent-red);
 }
 
 * {
