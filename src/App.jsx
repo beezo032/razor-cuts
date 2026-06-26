@@ -209,7 +209,7 @@ function App() {
     { id: 2, title: "Classic Straight Razor Shave", category: "shaves", src: "/images/gallery2.png" },
     { id: 3, title: "Premium Shop Lounge", category: "vibe", src: "/images/gallery3.png" },
     { id: 4, title: "Modern Slick Back Fade", category: "fades", src: "https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=600&auto=format&fit=crop" },
-    { id: 5, title: "Beard Sculpting", category: "beards", src: "https://images.unsplash.com/photo-1593702295094-aec22597af65?q=80&w=600&auto=format&fit=crop" },
+    { id: 5, title: "Beard Sculpting", category: "beards", src: "/images/beard_sculpting.png" },
     { id: 6, title: "Hot Towel Prep", category: "shaves", src: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=600&auto=format&fit=crop" }
   ];
 
