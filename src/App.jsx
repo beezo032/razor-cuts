@@ -210,7 +210,7 @@ function App() {
     { id: 3, title: "Premium Shop Lounge", category: "vibe", src: "/images/gallery3.png" },
     { id: 4, title: "Modern Slick Back Fade", category: "fades", src: "https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=600&auto=format&fit=crop" },
     { id: 5, title: "Beard Sculpting", category: "beards", src: "/images/beard_sculpting.png" },
-    { id: 6, title: "Hot Towel Prep", category: "shaves", src: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=600&auto=format&fit=crop" }
+    { id: 6, title: "Hot Towel Prep", category: "shaves", src: "/images/hot_towel_prep.png" }
   ];
 
   // VIP Club Memberships
@@ -393,10 +393,10 @@ function App() {
           <div className="experience-grid">
             <div className="experience-image-group">
               <div className="experience-img-container main-img">
-                <img src="/images/gallery3.png" alt="Premium barbershop leather chair and station" />
+                <img src="/images/experience_main.png" alt="Premium barbershop leather chair and lounge interior" />
               </div>
               <div className="experience-img-container offset-img">
-                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=400&auto=format&fit=crop" alt="Pouring beverage for a guest in the barbershop" />
+                <img src="/images/experience_beverage.png" alt="Pouring premium refreshment drink for a guest in the barbershop" />
               </div>
             </div>
             
@@ -596,23 +596,6 @@ function App() {
                 </div>
               </div>
             ))}
-
-            {/* Join the Team Block */}
-            <div className="crew-card join-crew-card">
-              <div className="join-crew-content">
-                <div className="join-icon-box">
-                  <Scissors size={40} className="red-text" />
-                </div>
-                <h3>Join The Crew</h3>
-                <p>We are always on the lookout for talented, licensed barbers who live and breathe grooming excellence. We offer competitive commissions, a premium atmosphere, and a massive loyal clientele.</p>
-                <div className="crew-benefits">
-                  <span>✓ High-End Commission Rates</span>
-                  <span>✓ Walk-ins Provided Daily</span>
-                  <span>✓ Modern Upscale Facility</span>
-                </div>
-                <a href="tel:+18436288468" className="btn btn-red">Apply Today</a>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -998,36 +981,30 @@ function App() {
               <li><a href="#transformations">Transformations</a></li>
               <li><a href="#team">Meet The Crew</a></li>
               <li><a href="#gallery">Lookbook Gallery</a></li>
-            </ul>
-          </div>
-
-          <div className="footer-column links-col">
-            <h4>Loyalty & Support</h4>
-            <ul>
               <li><a href="#memberships">VIP Memberships</a></li>
-              <li><a href="#faq">Frequently Asked Questions</a></li>
-              <li><a href="#book">Appointment Booking</a></li>
-              <li><a href="tel:+18436288468">Direct Phone Line</a></li>
+              <li><a href="#faq">FAQ</a></li>
             </ul>
           </div>
 
-          <div className="footer-column address-col">
-            <h4>Our Sanctuary</h4>
-            <p>
-              5 S Alliance Dr # B<br />
-              Goose Creek, SC 29445
-            </p>
-            <p className="footer-phone-number">
-              (843) 628-8468
-            </p>
+          <div className="footer-column info-col">
+            <h4>Service Hours</h4>
+            <ul>
+              <li>Mon - Fri: 10:30 AM - 6 PM</li>
+              <li>Sat: 7:00 AM - 3:00 PM</li>
+              <li>Sun: Closed</li>
+              <li style={{ marginTop: '1rem' }}><a href="tel:+18436288468">(843) 628-8468</a></li>
+            </ul>
+          </div>
+
+          <div className="footer-column contact-col">
+            <h4>Located In</h4>
+            <p>5 S Alliance Dr # B<br/>Goose Creek, SC 29445</p>
+            <a href="https://booksy.com" target="_blank" rel="noreferrer" className="btn btn-small btn-red" style={{ marginTop: '1rem', display: 'inline-block' }}>Book on Booksy</a>
           </div>
         </div>
-        
-        <div className="footer-copyright-banner">
-          <div className="container copyright-content">
-            <p>&copy; {new Date().getFullYear()} Razor Cuts Barbershop and Beauty Salon. All rights reserved.</p>
-            <p className="agency-credit">Crafted by <a href="https://github.com/beezo032/brightpath-web-studio" target="_blank" rel="noreferrer">Brightpath Web Studio</a></p>
-          </div>
+
+        <div className="footer-bottom">
+          <p>&copy; 2024 Razor Cuts Barbershop. All rights reserved. | Crafted with precision.</p>
         </div>
       </footer>
 
