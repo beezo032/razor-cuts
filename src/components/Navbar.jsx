@@ -31,6 +31,13 @@ const Navbar = () => {
 
   const activeStyle = ({ isActive }) => (isActive ? 'active' : '');
 
+  const handleLinkClick = (e, path) => {
+    if (location.pathname === path) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
+
   const navLinks = [
     { to: '/', label: 'Home' },
     { to: '/about', label: 'About' },
@@ -50,14 +57,14 @@ const Navbar = () => {
         aria-label="Main navigation"
       >
         <div className="container nav-content">
-          <Link to="/" className="nav-brand" aria-label="Razor Cuts — back to home">
+          <Link to="/" className="nav-brand" aria-label="Razor Cuts — back to home" onClick={(e) => handleLinkClick(e, '/')}>
             <Scissors size={18} className="logo-icon" aria-hidden="true" />
             Razor<span>Cuts</span>
           </Link>
 
           <div className="nav-links">
             {navLinks.map((link) => (
-              <NavLink key={link.to} to={link.to} className={activeStyle} end={link.to === '/'}>
+              <NavLink key={link.to} to={link.to} className={activeStyle} end={link.to === '/'} onClick={(e) => handleLinkClick(e, link.to)}>
                 {link.label}
               </NavLink>
             ))}
@@ -111,7 +118,7 @@ const Navbar = () => {
         aria-label="Navigation menu"
       >
         <div className="drawer-header">
-          <Link to="/" className="nav-brand" aria-hidden="true" onClick={() => setMobileMenuOpen(false)}>
+          <Link to="/" className="nav-brand" aria-hidden="true" onClick={(e) => { setMobileMenuOpen(false); handleLinkClick(e, '/'); }}>
             <Scissors size={17} className="logo-icon" />
             Razor<span>Cuts</span>
           </Link>
@@ -131,7 +138,7 @@ const Navbar = () => {
               to={link.to}
               className={activeStyle}
               end={link.to === '/'}
-              onClick={() => setMobileMenuOpen(false)}
+              onClick={(e) => { setMobileMenuOpen(false); handleLinkClick(e, link.to); }}
             >
               {link.label}
             </NavLink>

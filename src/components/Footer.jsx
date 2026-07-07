@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { Scissors } from 'lucide-react';
 
 const BOOKSY_URL = 'https://booksy.com';
@@ -41,14 +41,23 @@ const Facebook = ({ size = 24, ...props }) => (
 );
 
 const Footer = () => {
+  const location = useLocation();
+
+  const handleLinkClick = (e, path) => {
+    if (location.pathname === path) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
+
   return (
     <footer className="footer" role="contentinfo">
       <div className="container footer-grid">
         <div className="footer-column brand-col">
-          <div className="footer-brand">
+          <Link to="/" className="footer-brand" aria-label="Razor Cuts — back to home" onClick={(e) => handleLinkClick(e, '/')} style={{ textDecoration: 'none' }}>
             <Scissors size={16} className="logo-icon" aria-hidden="true" />
             Razor<span>Cuts</span>
-          </div>
+          </Link>
           <p className="footer-about-text">
             Precision cuts, clean fades, and traditional shaves in the heart of
             Goose Creek, SC. Proudly serving the Lowcountry one client at a time.
@@ -76,15 +85,15 @@ const Footer = () => {
         <div className="footer-column links-col">
           <h4>Quick Links</h4>
           <ul>
-            <li><Link to="/">Home</Link></li>
-            <li><Link to="/about">The Experience (About)</Link></li>
-            <li><Link to="/services">Services & Pricing</Link></li>
-            <li><Link to="/gallery">Lookbook Gallery</Link></li>
-            <li><Link to="/team">Meet the Barbers</Link></li>
-            <li><Link to="/reviews">Client Reviews</Link></li>
-            <li><Link to="/faq">FAQ</Link></li>
-            <li><Link to="/contact">Hours & Location</Link></li>
-            <li><Link to="/privacy">Privacy Policy</Link></li>
+            <li><Link to="/" onClick={(e) => handleLinkClick(e, '/')}>Home</Link></li>
+            <li><Link to="/about" onClick={(e) => handleLinkClick(e, '/about')}>The Experience (About)</Link></li>
+            <li><Link to="/services" onClick={(e) => handleLinkClick(e, '/services')}>Services & Pricing</Link></li>
+            <li><Link to="/gallery" onClick={(e) => handleLinkClick(e, '/gallery')}>Lookbook Gallery</Link></li>
+            <li><Link to="/team" onClick={(e) => handleLinkClick(e, '/team')}>Meet the Barbers</Link></li>
+            <li><Link to="/reviews" onClick={(e) => handleLinkClick(e, '/reviews')}>Client Reviews</Link></li>
+            <li><Link to="/faq" onClick={(e) => handleLinkClick(e, '/faq')}>FAQ</Link></li>
+            <li><Link to="/contact" onClick={(e) => handleLinkClick(e, '/contact')}>Hours & Location</Link></li>
+            <li><Link to="/privacy" onClick={(e) => handleLinkClick(e, '/privacy')}>Privacy Policy</Link></li>
           </ul>
         </div>
 
