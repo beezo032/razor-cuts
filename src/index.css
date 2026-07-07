@@ -1,72 +1,102 @@
-:root {
-  --color-bg-primary: #070707;
-  --color-bg-secondary: #0f0f0f;
-  --color-bg-tertiary: #151515;
-  --color-bg-card: #121212;
-  
-  --color-text-primary: #ffffff;
-  --color-text-secondary: #cccccc;
-  --color-text-muted: #777777;
+/* ============================================================
+   RAZOR CUTS — GLOBAL DESIGN TOKENS & BASE STYLES
+   index.css: variables, reset, body, global utilities only.
+   Component-level styles live in App.css.
+   ============================================================ */
 
-  --color-accent-red: #cc0000;
-  --color-accent-red-hover: #990000;
-  
+/* ── Design Tokens ── */
+:root {
+  /* Backgrounds — darkest to lightest */
+  --color-bg-primary:    #080808;
+  --color-bg-secondary:  #0E0E0E;
+  --color-bg-tertiary:   #141414;
+  --color-bg-card:       #1A1A1A;
+
+  /* Text */
+  --color-text-primary:   #F2F2F2;
+  --color-text-secondary: #AAAAAA;
+  --color-text-muted:     #606060;
+
+  /* Accent — warm crimson, refined */
+  --color-accent-red:       #B91C1C;
+  --color-accent-red-hover: #991B1B;
+  --color-red-glow:         rgba(185, 28, 28, 0.2);
+  --color-red-subtle:       rgba(185, 28, 28, 0.08);
+  --color-red-border:       rgba(185, 28, 28, 0.25);
+
+  /* Borders */
+  --color-border-subtle: rgba(255, 255, 255, 0.06);
+  --color-border-light:  rgba(255, 255, 255, 0.10);
+
+  /* Typography */
   --font-heading: 'Oswald', sans-serif;
-  --font-body: 'Inter', sans-serif;
-  
-  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
-  
-  --shadow-premium: 0 10px 30px rgba(0, 0, 0, 0.6);
-  --shadow-glow: 0 0 20px rgba(204, 0, 0, 0.25);
+  --font-body:    'Inter', sans-serif;
+  --font-serif:   'Playfair Display', Georgia, serif;
+
+  /* Transitions */
+  --transition-fast:   0.16s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.26s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow:   0.48s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Shadows */
+  --shadow-card:    0 2px 16px rgba(0, 0, 0, 0.45);
+  --shadow-premium: 0 8px 32px rgba(0, 0, 0, 0.65);
+  --shadow-glow:    0 0 20px var(--color-red-glow);
+
+  /* Shape */
+  --radius-card: 4px;
+  --radius-btn:  2px;
 }
 
+/* ── Selection ── */
 ::selection {
   background-color: var(--color-accent-red);
-  color: var(--color-text-primary);
+  color: #ffffff;
 }
 
-::-webkit-scrollbar {
-  width: 8px;
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-bg-primary); }
+::-webkit-scrollbar-thumb { background: #2a2a2a; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-accent-red); }
+
+/* ── Focus Visible — keyboard nav ── */
+*:focus { outline: none; }
+*:focus-visible {
+  outline: 2px solid var(--color-accent-red);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
-::-webkit-scrollbar-track {
-  background: var(--color-bg-primary);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--color-bg-tertiary);
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--color-accent-red);
-}
-
-* {
+/* ── Reset ── */
+*, *::before, *::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+/* ── Base ── */
+html { scroll-behavior: smooth; }
+
 body {
   font-family: var(--font-body);
   background-color: var(--color-bg-primary);
   color: var(--color-text-primary);
-  line-height: 1.6;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
 }
 
+/* ── Headings ── */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   text-transform: uppercase;
-  letter-spacing: 1px;
-  line-height: 1.2;
+  letter-spacing: 0.5px;
+  line-height: 1.12;
 }
 
+/* ── Elements ── */
 a {
   text-decoration: none;
   color: inherit;
@@ -79,109 +109,47 @@ button {
   font-family: inherit;
 }
 
-ul {
-  list-style: none;
-}
+ul { list-style: none; }
 
 img {
   max-width: 100%;
   display: block;
 }
 
-/* Common Classes */
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 1.5rem;
-}
+address { font-style: normal; }
 
-.section-padding {
-  padding: 5rem 0;
-}
-
-.text-center {
-  text-align: center;
-}
-
-/* Typography */
-.section-title {
-  font-size: 2.5rem;
-  margin-bottom: 1rem;
-  position: relative;
-  display: inline-block;
-}
-
-.section-title::after {
-  content: '';
+/* ── Skip to Content (accessibility) ── */
+.skip-to-content {
   position: absolute;
-  bottom: -10px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 60px;
-  height: 3px;
-  background-color: var(--color-accent-red);
-}
-
-.section-subtitle {
-  color: var(--color-text-secondary);
-  font-size: 1.1rem;
-  max-width: 600px;
-  margin: 0 auto 3rem;
-}
-
-/* Buttons */
-.btn {
-  display: inline-block;
-  padding: 1rem 2rem;
+  top: -120%;
+  left: 1rem;
+  background: var(--color-accent-red);
+  color: #fff;
+  padding: 0.7rem 1.4rem;
   font-family: var(--font-heading);
-  font-size: 1.1rem;
+  font-size: 0.85rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 1px;
-  transition: all var(--transition-normal);
-  text-align: center;
+  letter-spacing: 1.5px;
+  z-index: 10000;
+  border-radius: var(--radius-btn);
+  transition: top var(--transition-fast);
+}
+.skip-to-content:focus {
+  top: 1rem;
 }
 
-.btn-primary {
-  background-color: var(--color-accent-red);
-  color: white;
+/* ── Mobile bottom padding for sticky bar ── */
+@media (max-width: 767px) {
+  body { padding-bottom: 68px; }
 }
 
-.btn-primary:hover {
-  background-color: var(--color-accent-red-hover);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(211, 47, 47, 0.4);
-}
-
-.btn-secondary {
-  background-color: transparent;
-  color: white;
-  border: 2px solid white;
-}
-
-.btn-secondary:hover {
-  background-color: white;
-  color: var(--color-bg-primary);
-  transform: translateY(-2px);
-}
-
-.btn-gold {
-  background-color: var(--color-accent-gold);
-  color: var(--color-bg-primary);
-}
-
-.btn-gold:hover {
-  background-color: var(--color-accent-gold-hover);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4);
-}
-
-/* Responsive adjustments */
-@media (min-width: 768px) {
-  .section-title {
-    font-size: 3rem;
-  }
-  .section-padding {
-    padding: 7rem 0;
+/* ── Reduced Motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

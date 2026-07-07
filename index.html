@@ -2,51 +2,107 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Razor Cuts Barbershop &amp; Beauty Salon | Goose Creek, SC</title>
-    <meta name="description" content="Premium barbershop offering fresh cuts, clean fades, beard trims, and beauty salon services in Goose Creek, SC. Walk-ins welcome. Book online today." />
+    <meta name="theme-color" content="#080808" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
 
-    <!-- Open Graph / Social Sharing -->
+    <!-- Primary Meta -->
+    <title>Razor Cuts Barbershop &amp; Beauty Salon | Goose Creek, SC</title>
+    <meta name="description" content="Razor Cuts Barbershop in Goose Creek, SC — expert fades, straight-razor shaves, and beard trims. Serving Goose Creek, Ladson, Hanahan, Moncks Corner, and North Charleston. Walk-ins welcome." />
+    <link rel="canonical" href="https://razorcutsgoosecreek.com" />
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Razor Cuts Barbershop &amp; Beauty Salon | Goose Creek, SC" />
-    <meta property="og:description" content="Fresh cuts, clean fades, and expert beard grooming in Goose Creek. Walk-ins welcome — book your spot today." />
-    <meta property="og:image" content="/favicon.png" />
+    <meta property="og:description" content="Expert fades, straight-razor shaves, and beard trims in Goose Creek, SC. 4.5★ on Google. Walk-ins welcome — book your spot today." />
+    <meta property="og:image" content="https://razorcutsgoosecreek.com/images/hero.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:url" content="https://razorcutsgoosecreek.com" />
+    <meta property="og:site_name" content="Razor Cuts Barbershop" />
+    <meta property="og:locale" content="en_US" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Razor Cuts Barbershop &amp; Beauty Salon" />
-    <meta name="twitter:description" content="Fresh cuts, clean fades, beard grooming in Goose Creek, SC." />
-    <meta name="twitter:image" content="/favicon.png" />
+    <meta name="twitter:title" content="Razor Cuts Barbershop | Goose Creek, SC" />
+    <meta name="twitter:description" content="Expert fades, straight-razor shaves, and beard trims in Goose Creek, SC. Walk-ins always welcome." />
+    <meta name="twitter:image" content="https://razorcutsgoosecreek.com/images/hero.png" />
 
-    <!-- Local Business Schema (JSON-LD) -->
+    <!-- LocalBusiness Schema — BarberShop type with full local SEO -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "HairSalon",
+      "@type": "BarberShop",
       "name": "Razor Cuts Barbershop and Beauty Salon",
+      "url": "https://razorcutsgoosecreek.com",
+      "telephone": "+18436288468",
+      "priceRange": "$$",
+      "image": "https://razorcutsgoosecreek.com/images/hero.png",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "5 S Alliance Dr # B",
+        "streetAddress": "5 S Alliance Dr #B",
         "addressLocality": "Goose Creek",
         "addressRegion": "SC",
-        "postalCode": "29445"
+        "postalCode": "29445",
+        "addressCountry": "US"
       },
-      "telephone": "+18436288468",
-      "openingHours": ["Mo-Fr 10:30-18:00", "Sa 07:00-15:00"],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 32.9560,
+        "longitude": -80.0244
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "10:30",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday"],
+          "opens": "07:00",
+          "closes": "15:00"
+        }
+      ],
+      "areaServed": [
+        {"@type": "City", "name": "Goose Creek", "sameAs": "https://en.wikipedia.org/wiki/Goose_Creek,_South_Carolina"},
+        {"@type": "City", "name": "Ladson"},
+        {"@type": "City", "name": "Hanahan"},
+        {"@type": "City", "name": "Moncks Corner"},
+        {"@type": "City", "name": "North Charleston"},
+        {"@type": "City", "name": "Charleston"}
+      ],
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.5",
-        "reviewCount": "88"
-      }
+        "reviewCount": "88",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "sameAs": [
+        "https://www.facebook.com/[ADD_FACEBOOK_SLUG]",
+        "https://www.instagram.com/[ADD_INSTAGRAM_HANDLE]",
+        "https://www.yelp.com/biz/[ADD_YELP_SLUG]",
+        "https://maps.google.com/?cid=[ADD_GOOGLE_PLACE_CID]"
+      ]
     }
     </script>
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Fonts: Oswald + Inter + Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Performance: preload hero image -->
+    <link rel="preload" as="image" href="/images/hero.png" fetchpriority="high" />
+    <!-- Preconnect to external image CDN -->
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
   </head>
   <body>
     <div id="root"></div>
